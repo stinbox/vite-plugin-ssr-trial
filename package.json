@@ -1,0 +1,19 @@
+{
+  "name": "vite-plugin-ssr-trial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.2",
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "turbo": "^2.7.4",
+    "typescript": "^5.9.3"
+  }
+}

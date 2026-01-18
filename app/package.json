@@ -1,0 +1,20 @@
+{
+  "name": "ssr-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "ssr-plugin": "workspace:*",
+    "vite": "^7.3.1",
+    "vite-plugin-inspect": "^11.3.3"
+  },
+  "dependencies": {
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
